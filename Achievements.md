@@ -42,7 +42,7 @@ Importantly, getting achievements should be able to trigger other achievements. 
 * Three Musketeers: Win a game on a three-player team.
 * Three Stooges: Lose a game on a three-player team.
 * Strength in Numbers: In a three-player team, beat a two player team.
-* Mini-tournament: In a three-player team, beat two other three-player in one game.
+* Mini-tournament: In a three-player team, beat two other three-player teams on the same day.
 
 * Josef Bican: Make the top 5 list (by score)
 * Tired of Winning: Make the top 5 list (by wins)
