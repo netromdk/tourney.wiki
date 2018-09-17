@@ -3,6 +3,8 @@ Achievements could be direct, like reacting to number of wins, loses etc., or me
 
 Each achievement class instance should inherit from and implement a base `Achievement` class. It's important that each instance can state which behaviors it accepts, an update function to process behaviors as they happen (channeled via an overall achievements manager class - `Achievements`?), and a way to serialize/deserialize progress data per user so it can be persisted in the achievements JSON data store.
 
+The overall achievements manager should load/save data about which users have certain achievements and their progress by serializing from each of the instances.
+
 # Ideas for achievement behaviors
 * Winning a match
 * Losing a match
