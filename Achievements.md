@@ -5,6 +5,9 @@ Each achievement class instance should inherit from and implement a base `Achiev
 
 The overall achievements manager should load/save data about which users have certain achievements and their progress by serializing from each of the instances.
 
+## Meta-achievements
+Importantly, getting achievements should be able to trigger other achievements. And achievements need to be able to view data saved for other achievements. So achievement data should probably be stored centrally (per user).
+
 # Ideas for achievement behaviors
 * Winning a match
 * Losing a match
@@ -58,7 +61,7 @@ The overall achievements manager should load/save data about which users have ce
 
 * Flawless Victory: Win a perfect match.
 
-Meta:
+## Meta:
 
 * Achiever: Got an achievement.
 * Overachiever: Got 5 achievements.
