@@ -13,4 +13,12 @@ The overall achievements manager should load/save data about which users have ce
 * Leaving today's game
 
 # Ideas for achievements
-* Stats Obsessive: Checked !mystats 100 times
+* Stats Obsessive: Checked `!mystats` 100 times
+* Commander: Invoked 10 commands
+* Commander Lieutenant: Invoked 20 commands
+* Commander Captain: Invoked 30 commands
+* Commander Major: Invoked 40 commands
+* Commander Major General: Invoked 50 commands
+* Commander Lieutenant General: Invoked 75 commands
+* Commander General: Invoked 150 commands
+* Commander Field Marshal: Invoked 300 commands
