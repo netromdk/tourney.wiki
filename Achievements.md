@@ -22,3 +22,45 @@ The overall achievements manager should load/save data about which users have ce
 * Commander Lieutenant General: Invoked 75 commands
 * Commander General: Invoked 150 commands
 * Commander Field Marshal: Invoked 300 commands
+* Bronze participation trophy: Join 5 games.
+* Silver participation trophy: Join 50 games.
+* Gold participation trophy: Join 100 games.
+* Bronze Winner: Won a match.
+* Silver Winner: Won 5 matches!
+* Gold Winner: Won 50 matches!! Now get back to work.
+* Bad Luck: Lost a match.
+* Extremely Bad Luck: Lost 5 matches.
+* Unbelievably Bad Luck: Lost 10 matches.
+* Black Voodoo: Lost two matches in a row.
+* Extremely Black Voodoo: Lost three matches in a row.
+
+* No Cigar: Lose a game at Golden Goal.
+
+* Three Musketeers: Win a game on a three-player team.
+* Three Stooges: Lose a game on a three-player team.
+
+* Josef Bican: Make the top 5 list (by score)
+* Tired of Winning: Make the top 5 list (by wins)
+* Bayern-München: Make the top 5 teams list
+* Team player: Make the top 5 teams list in multiple teams.
+
+* Obsessed: Checked stats 10 times.
+* Self-obsessed: Checked own stats 10 times.
+
+* Reporter: Reported a score with !win, !lose or !score.
+* Journalist: Reported 10 scores with !win, !lose or !score.
+* Fake News: Tried to report an already scored or non-existent match.
+
+* Gracious loser: Reported a game in which your team lost.
+* Shameful loser: Try to report a loss to foosball bot in a DM.
+
+* RTFM: Use the !help command.
+
+* Flawless Victory: Win a perfect match.
+
+Meta:
+
+* Achiever: Got an achievement.
+* Overachiever: Got 5 achievements.
+* Extreme Overachiever: Got 10 achievements.
+* Grand Supreme Overachiever: Got all currently known achievements.
