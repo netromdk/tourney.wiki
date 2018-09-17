@@ -60,6 +60,7 @@ Importantly, getting achievements should be able to trigger other achievements. 
 * RTFM: Use the !help command.
 
 * Flawless Victory: Win a perfect match.
+* Flawless Defeat: Lose a perfect match.
 
 ## Meta:
 
