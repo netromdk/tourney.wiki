@@ -17,14 +17,14 @@ Importantly, getting achievements should be able to trigger other achievements. 
 
 # Ideas for achievements
 * Stats Obsessive: Checked `!mystats` 100 times
-* Commander: Invoked 10 commands
-* Commander Lieutenant: Invoked 20 commands
-* Commander Captain: Invoked 30 commands
-* Commander Major: Invoked 40 commands
-* Commander Major General: Invoked 50 commands
-* Commander Lieutenant General: Invoked 75 commands
-* Commander General: Invoked 150 commands
-* Commander Field Marshal: Invoked 300 commands
+* Commander: Invoked 10 commands 👍 
+* Commander Lieutenant: Invoked 20 commands 👍
+* Commander Captain: Invoked 30 commands 👍
+* Commander Major: Invoked 40 commands 👍
+* Commander Major General: Invoked 50 commands 👍
+* Commander Lieutenant General: Invoked 75 commands 👍
+* Commander General: Invoked 150 commands 👍
+* Commander Field Marshal: Invoked 300 commands 👍
 * Bronze participation trophy: Join 5 games.
 * Silver participation trophy: Join 50 games.
 * Gold participation trophy: Join 100 games.
@@ -59,7 +59,7 @@ Importantly, getting achievements should be able to trigger other achievements. 
 * Gracious loser: Reported a game in which your team lost.
 * Shameful loser: Try to report a loss to foosball bot in a DM.
 
-* RTFM: Use the !help command.
+* RTFM: Use the !help command. 👍
 
 * Flawless Victory: Win a perfect match.
 * Flawless Defeat: Lose a perfect match.
