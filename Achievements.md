@@ -28,9 +28,9 @@ Importantly, getting achievements should be able to trigger other achievements. 
 * Bronze participation trophy: Join 5 games 👍
 * Silver participation trophy: Join 50 games 👍
 * Gold participation trophy: Join 100 games 👍
-* Bronze Winner: Won a match
-* Silver Winner: Won 5 matches!
-* Gold Winner: Won 50 matches!! Now get back to work.
+* Bronze Winner: Won a match 👍
+* Silver Winner: Won 5 matches! 👍
+* Gold Winner: Won 50 matches!! Now get back to work. 👍
 * Bad Luck: Lost a match
 * Extremely Bad Luck: Lost 5 matches
 * Unbelievably Bad Luck: Lost 10 matches
