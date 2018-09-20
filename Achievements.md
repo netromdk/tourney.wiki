@@ -25,9 +25,9 @@ Importantly, getting achievements should be able to trigger other achievements. 
 * Commander Lieutenant General: Invoked 75 commands 👍
 * Commander General: Invoked 150 commands 👍
 * Commander Field Marshal: Invoked 300 commands 👍
-* Bronze participation trophy: Join 5 games
-* Silver participation trophy: Join 50 games
-* Gold participation trophy: Join 100 games
+* Bronze participation trophy: Join 5 games 👍
+* Silver participation trophy: Join 50 games 👍
+* Gold participation trophy: Join 100 games 👍
 * Bronze Winner: Won a match
 * Silver Winner: Won 5 matches!
 * Gold Winner: Won 50 matches!! Now get back to work.
