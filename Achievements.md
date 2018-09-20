@@ -53,8 +53,8 @@ Importantly, getting achievements should be able to trigger other achievements. 
 * Bayern-München: Make the top 5 teams list
 * Team Player: Make the top 5 teams list in multiple teams
 
-* Obsessed: Checked stats 10 times with `!stats`
-* Self-Obsessed: Checked own stats 10 times with `!mystats`
+* Obsessed: Checked stats 10 times with `!stats` 👍
+* Self-Obsessed: Checked own stats 10 times with `!mystats` 👍
 
 * Reporter: Reported a score
 * Journalist: Reported 10 scores
