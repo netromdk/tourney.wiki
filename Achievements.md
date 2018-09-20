@@ -67,8 +67,8 @@ Importantly, getting achievements should be able to trigger other achievements. 
 * RTFM: Use the !help command. 👍
 * Butterfingers: Provide invalid parameters for a command
 
-* Flawless Victory: Win a perfect match
-* Flawless Defeat: Lose a perfect match
+* Flawless Victory: Win a perfect match 👍
+* Flawless Defeat: Lose a perfect match 👍
 
 * Scorigami: Achieve a previously unachieved score
 
