@@ -31,9 +31,9 @@ Importantly, getting achievements should be able to trigger other achievements. 
 * Bronze Winner: Won a match 👍
 * Silver Winner: Won 5 matches! 👍
 * Gold Winner: Won 50 matches!! Now get back to work. 👍
-* Bad Luck: Lost a match
-* Extremely Bad Luck: Lost 5 matches
-* Unbelievably Bad Luck: Lost 10 matches
+* Bad Luck: Lost a match 👍
+* Extremely Bad Luck: Lost 5 matches 👍
+* Unbelievably Bad Luck: Lost 10 matches 👍
 * Black Voodoo: Lost two matches in a row
 * Extremely Black Voodoo: Lost three matches in a row
 
