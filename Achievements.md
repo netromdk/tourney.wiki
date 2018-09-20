@@ -56,9 +56,9 @@ Importantly, getting achievements should be able to trigger other achievements. 
 * Obsessed: Checked stats 10 times with `!stats` 👍
 * Self-Obsessed: Checked own stats 10 times with `!mystats` 👍
 
-* Reporter: Reported a score
-* Journalist: Reported 10 scores
-* Anchorman: Reported 50 scores
+* Reporter: Reported a score 👍
+* Journalist: Reported 10 scores 👍
+* Anchorman: Reported 50 scores 👍
 * Special Correspondent: Beat five other people to reporting a score (after a 3v3 match)
 * Gracious Loser: Reported a match in which your team lost
 * Snitch: Report a match you weren't in
