@@ -37,8 +37,8 @@ Importantly, getting achievements should be able to trigger other achievements. 
 * Black Voodoo: Lost two matches in a row
 * Extremely Black Voodoo: Lost three matches in a row
 
-* No Sweat: Win a match at Golden Goal
-* No Cigar: Lose a match at Golden Goal
+* No Sweat: Win a match at Golden Goal 👍
+* No Cigar: Lose a match at Golden Goal 👍
 
 * Three Amigos: Win a match on a three-player team
 * Three Musketeers: Win 10 matches on a three-player team
