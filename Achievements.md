@@ -25,50 +25,56 @@ Importantly, getting achievements should be able to trigger other achievements. 
 * Commander Lieutenant General: Invoked 75 commands 👍
 * Commander General: Invoked 150 commands 👍
 * Commander Field Marshal: Invoked 300 commands 👍
-* Bronze participation trophy: Join 5 games.
-* Silver participation trophy: Join 50 games.
-* Gold participation trophy: Join 100 games.
-* Bronze Winner: Won a match.
+* Bronze participation trophy: Join 5 games
+* Silver participation trophy: Join 50 games
+* Gold participation trophy: Join 100 games
+* Bronze Winner: Won a match
 * Silver Winner: Won 5 matches!
 * Gold Winner: Won 50 matches!! Now get back to work.
-* Bad Luck: Lost a match.
-* Extremely Bad Luck: Lost 5 matches.
-* Unbelievably Bad Luck: Lost 10 matches.
-* Black Voodoo: Lost two matches in a row.
-* Extremely Black Voodoo: Lost three matches in a row.
+* Bad Luck: Lost a match
+* Extremely Bad Luck: Lost 5 matches
+* Unbelievably Bad Luck: Lost 10 matches
+* Black Voodoo: Lost two matches in a row
+* Extremely Black Voodoo: Lost three matches in a row
 
-* No Cigar: Lose a game at Golden Goal.
+* No Sweat: Win a match at Golden Goal
+* No Cigar: Lose a match at Golden Goal
 
-* Three Musketeers: Win a game on a three-player team.
-* Three Stooges: Lose a game on a three-player team.
-* Strength in Numbers: In a three-player team, beat a two player team.
-* Mini-tournament: In a three-player team, beat two other three-player teams on the same day.
+* Three Amigos: Win a match on a three-player team
+* Three Musketeers: Win 10 matches on a three-player team
+
+* Three Stooges: Lose a match on a three-player team
+
+* Strength in Numbers: In a three-player team, beat a two player team
+* Mini-Tournament: In a three-player team, beat two other three-player teams on the same day
 
 * Josef Bican: Make the top 5 list (by score)
 * Tired of Winning: Make the top 5 list (by wins)
 * Bayern-München: Make the top 5 teams list
-* Team player: Make the top 5 teams list in multiple teams.
+* Team Player: Make the top 5 teams list in multiple teams
 
-* Obsessed: Checked stats 10 times.
-* Self-obsessed: Checked own stats 10 times.
+* Obsessed: Checked stats 10 times with `!stats`
+* Self-Obsessed: Checked own stats 10 times with `!mystats`
 
-* Reporter: Reported a score with !win, !lose or !score.
-* Journalist: Reported 10 scores with !win, !lose or !score.
-* Fake News: Tried to report an already scored or non-existent match.
-
-* Gracious loser: Reported a game in which your team lost.
-* Shameful loser: Try to report a loss to foosball bot in a DM.
+* Reporter: Reported a score
+* Journalist: Reported 10 scores
+* Anchorman: Reported 50 scores
+* Special Correspondent: Beat five other people to reporting a score (after a 3v3 match)
+* Gracious Loser: Reported a match in which your team lost
+* Snitch: Report a match you weren't in
+* Fake News: Tried to report an already scored or non-existent match
 
 * RTFM: Use the !help command. 👍
+* Butterfingers: Provide invalid parameters for a command
 
-* Flawless Victory: Win a perfect match.
-* Flawless Defeat: Lose a perfect match.
+* Flawless Victory: Win a perfect match
+* Flawless Defeat: Lose a perfect match
 
-* Scorigami: Achieve a previously unachieved score.
+* Scorigami: Achieve a previously unachieved score
 
 ## Meta:
 
-* Achiever: Got an achievement.
-* Overachiever: Got 5 achievements.
-* Extreme Overachiever: Got 10 achievements.
-* Grand Supreme Overachiever: Got all currently known achievements.
+* Achiever: Got an achievement
+* Overachiever: Got 10 achievements
+* Extreme Overachiever: Got 25 achievements
+* Grand Supreme Overachiever: Got all other currently known achievements
