@@ -16,7 +16,6 @@ Importantly, getting achievements should be able to trigger other achievements. 
 * Leaving today's game
 
 # Ideas for achievements
-* Stats Obsessive: Checked `!mystats` 100 times
 * Commander: Invoked 10 commands 👍 
 * Commander Lieutenant: Invoked 20 commands 👍
 * Commander Captain: Invoked 30 commands 👍
@@ -66,11 +65,16 @@ Importantly, getting achievements should be able to trigger other achievements. 
 
 * RTFM: Use the !help command. 👍
 * Butterfingers: Provide invalid parameters for a command
+* I Before E: Misspelled "achievements"
 
 * Flawless Victory: Win a perfect match 👍
 * Flawless Defeat: Lose a perfect match 👍
 
 * Scorigami: Achieve a previously unachieved score
+
+* Sore: Leave the #foosball channel
+* Detoxing: Leave the #foosball channel 5 times
+* I Wish I Could Quit You: Leave the #foosball channel 10 times
 
 ## Meta:
 
