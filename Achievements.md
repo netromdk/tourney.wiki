@@ -72,9 +72,9 @@ Importantly, getting achievements should be able to trigger other achievements. 
 
 * Scorigami: Achieve a previously unachieved score
 
-* Sore: Leave the #foosball channel
-* Detoxing: Leave the #foosball channel 5 times
-* I Wish I Could Quit You: Leave the #foosball channel 10 times
+* Sore: Leave the #foosball channel 👍 
+* Detoxing: Leave the #foosball channel 5 times 👍 
+* I Wish I Could Quit You: Leave the #foosball channel 10 times 👍 
 
 ## Meta:
 
