@@ -27,6 +27,7 @@ Importantly, getting achievements should be able to trigger other achievements. 
 * Bronze participation trophy: Join 5 games 👍
 * Silver participation trophy: Join 50 games 👍
 * Gold participation trophy: Join 100 games 👍
+* Early Bird: Be the first player to join the game of the day 👍
 * Bronze Winner: Won a match 👍
 * Silver Winner: Won 5 matches! 👍
 * Gold Winner: Won 50 matches!! Now get back to work. 👍
@@ -39,12 +40,17 @@ Importantly, getting achievements should be able to trigger other achievements. 
 * No Sweat: Win a match at Golden Goal 👍
 * No Cigar: Lose a match at Golden Goal 👍
 
-* Three Amigos: Win a match on a three-player team
-* Three Musketeers: Win 10 matches on a three-player team
+* Three Amigos: Win a match on a three-player team 👍
+* Three Musketeers: Win 3 matches on a three-player team 👍
+* Three Kings: Win 33 matches on a three-player team 👍
+* Holy Trinity: Win 333 matches on a three-player team 👍
 
 * Three Stooges: Lose a match on a three-player team
 
-* Strength in Numbers: In a three-player team, beat a two player team
+* Strength in Numbers: In a three-player team, beat a two player team 👍
+* E Pluribus: In a three-player team, beat a two player team 10 times 👍
+* My Name is Legion: In a three-player team, beat a two player team 50 times 👍
+
 * Mini-Tournament: In a three-player team, beat two other three-player teams on the same day
 
 * Josef Bican: Make the top 5 list (by score)
@@ -60,12 +66,12 @@ Importantly, getting achievements should be able to trigger other achievements. 
 * Anchorman: Reported 50 scores 👍
 * Special Correspondent: Beat five other people to reporting a score (after a 3v3 match)
 * Gracious Loser: Reported a match in which your team lost
-* Snitch: Report a match you weren't in
+* Snitch: Report a match you weren't in 👍
 * Fake News: Tried to report an already scored or non-existent match
 
 * RTFM: Use the !help command. 👍
 * Butterfingers: Provide invalid parameters for a command
-* I Before E: Misspelled "achievements"
+* I Before E: Misspelled "achievements" 👍
 
 * Flawless Victory: Win a perfect match 👍
 * Flawless Defeat: Lose a perfect match 👍
