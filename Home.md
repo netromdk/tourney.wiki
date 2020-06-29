@@ -16,7 +16,7 @@ Some of the achievements don't work! There's an achevievement for working out wh
 
 ## Matchmaking
 
-Matchmaking uses the [Trueskill python package]{https://trueskill.org/}, based on the [Trueskill system]{https://en.wikipedia.org/wiki/TrueSkill} used by Microsoft in less important online game experiences. It is thus foolproof and perfect as long as you don't try to understand or question it, ever.
+Matchmaking uses the [Trueskill python package](https://trueskill.org/), based on the [Trueskill system](https://en.wikipedia.org/wiki/TrueSkill) used by Microsoft in less important online game experiences. It is thus foolproof and perfect as long as you don't try to understand or question it, ever.
 
 When pitting teams against each other, the matchmaking system tries to optimize the "quality" of the matches, which is to say its estimate of how evenly skilled the two teams are. Disparity between players on each team makes this hard and unreliable, but it does its best.
 
@@ -24,6 +24,6 @@ When pitting teams against each other, the matchmaking system tries to optimize 
 
 If you have ideas for improvements, please request access to the github project and code them yourself!
 
-Alternatively, you can submit your wildest pipe dreams anonymously in [this shared document]{https://docs.google.com/document/d/1s25pArlsl3bYPdHuP9umvJdYqvUHEdmO2Eyn4X6Sip0/edit?usp=sharing}
+Alternatively, you can submit your wildest pipe dreams anonymously in [this shared document](https://docs.google.com/document/d/1s25pArlsl3bYPdHuP9umvJdYqvUHEdmO2Eyn4X6Sip0/edit?usp=sharing)
 
 All suggestions are welcome. Some may even be implemented.
